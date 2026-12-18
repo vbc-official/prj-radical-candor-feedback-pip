@@ -1,0 +1,17 @@
+{
+  "name": "prj-radical-candor-feedback-pip",
+  "displayName": "Delivering Direct, Kind Feedback and Fair Performance Improvement Plans (Góp ý thẳng thắn, nhân văn và xây dựng kế hoạch cải thiện hiệu suất PIP)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/prj-radical-candor-feedback-pip",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Delivering Direct, Kind Feedback and Fair Performance Improvement Plans | Góp ý thẳng thắn, nhân văn và xây dựng kế hoạch cải thiện hiệu suất PIP - Hướng dẫn quản lý phản hồi dựa",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply prj-radical-candor-feedback-pip (Góp ý thẳng thắn, nhân văn và xây dựng kế hoạch cải thiện hiệu suất PIP) to my current task",
+    "Validate inputs and checklist for prj-radical-candor-feedback-pip"
+  ]
+}
